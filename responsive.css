@@ -1,0 +1,41 @@
+@media screen and (max-width: 721px) {
+
+    .box {
+        height: 40px;
+        font-size: 150%;
+    }
+
+    .card1 {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        margin-left: 30%;
+    }
+}
+
+@media screen and (max-width: 580px) {
+    .container-fluid {
+        width: 90%;
+    }
+
+    .box {
+        height: 30%;
+        font-size: 130%;
+    }
+
+    .card1 {
+        width: 100%;
+        margin-left: 20%;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .box {
+        font-size: 110%;
+    }
+
+    .card1 {
+        margin-left: 10%;
+    }
+
+}

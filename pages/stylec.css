@@ -1,0 +1,56 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+.box {
+    background-color: aqua;
+    width: 100%;
+    height: 80px;
+    color: black;
+    font-size: 340%;
+    text-align: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 50% 30%;
+    background-color: chartreuse;
+    gap: 150px;
+    padding: 50px;
+}
+
+.container>div {
+    background-color: aliceblue;
+    margin-left: 20%;
+    border: 2px solid black;
+    font-size: 20px;
+    text-align: center;
+    height: 460px;
+    width: 100%;
+    text-align: left;
+}
+
+.box1 {
+    background-image: url("../images/G63.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.box2 {
+    background-image: url("../images/bmw.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.box3 {
+    background-image: url("../images/RR.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
